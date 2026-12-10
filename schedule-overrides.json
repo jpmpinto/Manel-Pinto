@@ -23,14 +23,6 @@
       "received_at": "2026-10-30",
       "reason": "A Circular 264 da AF Porto confirmou G.D.C. Ferreira x Dragon Force F.C. “C” em 14/11/2026 às 12:00, no Estádio Universidade da Maia - LCA2. A FPF confirma os restantes campos do jogo, mas não publica a hora; mantém-se apenas o kickoff confirmado pela AF Porto.",
       "updated_at": "2026-11-19T09:58:00+00:00"
-    },
-    "fpf-r8": {
-      "kickoff": "10:15",
-      "source": "Outlook: rececaodragonforceporto@dragonforce.pt; AF Porto, Circular 297",
-      "subject": "Jogo - Sub 5",
-      "received_at": "2026-12-09T15:18:34Z",
-      "reason": "Email do clube e Circular 297 confirmam 12/12/2026 às 10:15 no Complexo Desportivo Custóias; concentração às 09:30. Snapshot FPF indica 11:30.",
-      "updated_at": "2026-12-10T09:56:05Z"
     }
   }
 }
